@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <title>Formulário de Pedidos</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <section class="interface">
+        <form class="form">
+            <fieldset class="form-padding">
+                <legend class="form-title">
+                    <h2>Formulário de Pedidos Especiais</h2>
+                </legend>
+                <fieldset class="form-padding">
+                    <legend class="form-title">Dados do Cliente 📄</legend>
+                    <div class="aligned-form">
+                        <div class="form-field ">
+                            <label for="nome">Nome:</label>
+                            <input type="text" placeholder="Seu nome completo" id="nome" required>
+                        </div>
+                        <div id="msg"></div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-padding">
+                    <legend class="form-title">Detalhes do Pedido 📜</legend>
+
+                    <fieldset class="form-padding itens">
+                        <legend class="form-title">Produtos</legend>
+                        <div>
+                            <select id="produtos" name="nomeProdutos" required>
+                            </select>
+                            <input type="number" id="quantidade" placeholder="quantidade" required value="1">
+                            <input type="button" value="Adicionar" id="adicionar">
+                        </div>
+                    </fieldset>
+
+
+                    <fieldset class="form-padding">
+                        <legend class="form-title">Informações Adicionais 📄</legend>
+
+                        <div>
+                            <label for="subTotal">Subtotal:</label>
+                            <input type="number" name="subTotal" id="subTotal" disabled>
+                        </div>
+
+                        <div>
+                            <label for="imposto">Imposto:</label>
+                            <input type="number" name="imposto" id="imposto" disabled>
+
+                            <input type="button" id="btnImposto" value="Calcular Imposto 8%">
+                        </div>
+
+                        <div>
+                            <label for="taxaEntrega">Taxa de Entrega:</label>
+                            <input type="text" name="frete" id="taxaEntrega" disabled>
+                            <label for="distancia">Distância:</label>
+                            <input type="text" name="frete" id="distancia" required placeholder="km">
+
+                            <input type="button" id="btnTaxaEntrega" value="Taxa de Entrega">
+                        </div>
+
+                        <div>
+                            <label for="desconto">Desconto:</label>
+                            <input type="number" name="desconto" id="desconto" disabled>
+
+                            <input type="button" id="btnDesconto" value="Calcular Desconto">
+                        </div>
+
+                        <div>
+                            <label for="valorFrete">Frete:</label>
+                            <input type="text" name="frete" id="valorFrete" disabled>
+
+                            <input type="button" id="btnFrete" value="Verificar Frete">
+                        </div>
+
+                        <div>
+                            <label for="valorFinal">Valor Final:</label>
+                            <input type="number" name="valorFinal" id="valorFinal" disabled>
+
+                            <input type="button" id="btnValorFinal" value="Valor Final">
+                        </div>
+
+                        <div class="form-padding  itens">
+                            <p>Produtos Selecionados:</p>
+                            <ul id="listaProdutos"></ul>
+                        </div>
+                    </fieldset>
+                </fieldset>
+            </fieldset>
+        </form>
+    </section>
+
+    <script src="./dados.js"></script>
+    <script src="./app.js"></script>
+</body>
+
+</html>

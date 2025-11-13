@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+@font-face {
+    font-family: 'FontLogo';
+    src: url('../font/bubblegum-sans-regular.otf');
+}
+
+:root {
+    --color-primary: #F5F5DC;
+    --color-secondary: #2F1B14;
+    --cor-link-hover: #FF8C00;
+    --cor-Secundaria_t_alpha: #2f1b1483;
+
+    --cor-Primaria_t: #8B4513;
+    --cor-Primaria_alpha: #8b45132a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    color: var(--color-secondary);
+    user-select: none;
+    background: var(--color-primary);
+
+}
+
+.interface {
+    position: relative;
+    min-height: 100vh;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+/* ------------------ formulário --------------------------------------- */
+
+.form {
+    margin: 0 auto;
+    padding: 20px 0;
+    max-width: 700px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    box-shadow: 0px 0px 8px rgba(255, 140, 0, 0.5);
+}
+
+span.span-bold {
+    font-weight: bold;
+}
+
+.form-padding {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border: 1px solid var(--cor-Texto);
+    margin: 10px 0;
+}
+
+.form-title {
+    font-family: 'FontLogo', sans-serif;
+    font-size: 1em;
+    letter-spacing: 1.1px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    max-width: 200px;
+    margin-left: 10px;
+    
+}
+.form-padding .itens {
+    display: flex;
+}
+
+.aligned-form {
+    display: flex;
+    justify-content: space-between;
+}
+
+.aligned-form label {
+    align-self: center;
+}
+
+input[type="text"],
+input[type="number"] {
+    padding: 2px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    flex-grow: 1;
+    width: auto;
+}
+input#distancia{
+    width: 50px;
+}
+
+.form-padding ul{
+    padding-left: 15px;
+    text-align: left;
+    font-size: .7rem;
+}
+.form-padding ul li{
+    list-style:decimal;
+    padding: 2px 0;
+    font-weight: 500;
+}
+.form-padding ul li span{
+   margin-left: 10px;
+}
